@@ -23,10 +23,10 @@ Must check if CUDA path has been added to system environment variables and proce
 To access System Environment Variable: Control panel -> system and security -> system -> Advanced System Settings
 
 Once there go to the advanced tab and click Environment Variables on the bottom.     
-![Image](https://ibb.co/X27kZ4D)
+![](https://ibb.co/X27kZ4D)
 
 click path and then edit.           
-![image2](https://ibb.co/MSJx4q7)
+![](https://ibb.co/MSJx4q7)
     
 
 Ensure: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.4\bin and C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.4\libnvvp are in the list. If not, proceed to add them. 
