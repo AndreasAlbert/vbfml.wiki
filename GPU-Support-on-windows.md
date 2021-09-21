@@ -22,12 +22,7 @@ For Windows users, some extra dependencies must be installed in order to allow T
 Must check if CUDA path has been added to system environment variables and proceed to add them if not.     
 To access System Environment Variable: Control panel -> system and security -> system -> Advanced System Settings
 
-Once there go to the advanced tab and click Environment Variables on the bottom.     
-![](https://ibb.co/X27kZ4D)
-
-click path and then edit.           
-![](https://ibb.co/MSJx4q7)
-    
+Once there go to the advanced tab and click Environment Variables on the bottom, click path and then edit.           
 
 Ensure: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.4\bin and C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.4\libnvvp are in the list. If not, proceed to add them. 
 
