@@ -29,5 +29,7 @@ Ensure: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.4\bin and C:\Prog
 
 
 
-
+# References:
+[Towards Data Science Tutorial](https://towardsdatascience.com/installing-tensorflow-with-cuda-cudnn-and-gpu-support-on-windows-10-60693e46e781)       
+[Nvidia Cuda Documentation](https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html)
 
