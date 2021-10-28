@@ -1,6 +1,3 @@
-
-# Training frame work implementation
-
 The core of this package is an implementation of the data input into keras. It is assumed that the input data is available as one or multiple ROOT files per physics data set. Each ROOT file contains a TTree, the branches of which can be used as input features for training. Each entry in the TTree (typically corresponding to one collision event in the context of HEP analysis), is understood as an independent sample for training. The main feature of the implementation is that it natively handles the case of multiple input physics data sets. 
 
 ## Data sets 
@@ -18,7 +15,7 @@ Operations like this one are made easier using `vbfml.training.util.select_and_l
 ### Data set weights
 Each data set can be assigned a numerical `weight` attribute.  This weight will be propagated to the per-event weights discussed below.
 
-## Reading of input data
+## Reading input data
 
 Data is read from disk with the `vbfml.input.sequences.MultiDatasetSequence` class. It inherits from [keras.utils.Sequence](https://www.tensorflow.org/api_docs/python/tf/keras/utils/Sequence), which defines the basic interface.
 
