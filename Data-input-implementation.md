@@ -42,7 +42,7 @@ In all cases, `features`, `labels` and `weights` are `numpy.ndarray`s. In each r
 
 The main advantage of this interface is that it can directly be understood by the fitting method in keras:
 
-```
+```python3
 model = some_keras_model()
 model.fit(x=mds)
 ```
@@ -55,7 +55,7 @@ The implementation of `MultiDatasetSequence` takes care of tailoring the interfa
 
 Here's an example instantiation:
 
-```
+```python3
 sequence = MultiDatasetSequence(
         branches=["pt","eta"],
         batch_size=50,
